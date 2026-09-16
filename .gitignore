@@ -1,0 +1,38 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.whl
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Cache directories
+.ruff_cache/
+.pytest_cache/
+.mypy_cache/
+
+# Environment files and credentials
+.env
+.env.*
+!.env.template
+gha-creds-*.json
+*.pem
+*.key
+
+# Deployment outputs and metadata (contains runtime resource IDs)
+deployment_metadata.json
+02-scale/deployment_metadata.json
+
+# OS and Editor files
+.DS_Store
+.vscode/
+.idea/
+
+# Local build / lock / logs
+*.log
+local/
+recaps/
+plans/

@@ -1,0 +1,9 @@
+{
+  "control_room_agent_engine_id": "projects/<PROJECT_NUMBER>/locations/us-central1/reasoningEngines/<REASONING_ENGINE_ID>",
+  "control_room_agent_sa": "execution-agent-sa@<PROJECT_ID>.iam.gserviceaccount.com",
+  "crew_agent_engine_id": "projects/<PROJECT_NUMBER>/locations/us-central1/reasoningEngines/<REASONING_ENGINE_ID>",
+  "crew_agent_sa": "execution-agent-sa@<PROJECT_ID>.iam.gserviceaccount.com",
+  "crewai_patched_wheel": "vendor/crewai-1.6.1-py3-none-any.whl",
+  "planning_agent_engine_id": "projects/<PROJECT_NUMBER>/locations/us-central1/reasoningEngines/<REASONING_ENGINE_ID>",
+  "planning_agent_sa": "planning-agent-sa@<PROJECT_ID>.iam.gserviceaccount.com"
+}
