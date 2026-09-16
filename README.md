@@ -2,6 +2,8 @@
 
 A repository showcasing enterprise-scale multi-agent systems and search infrastructure powered by Google Cloud Vertex AI, Agent Engine, LangGraph, CrewAI, MCP, and the A2A Protocol.
 
+**Live Demo:** https://scale-control-room-nhhfh7g7iq-uc.a.run.app/ui/
+
 ## Projects
 
 - **[02-scale/](02-scale/)**: **Global Retail IT Orchestrator**  

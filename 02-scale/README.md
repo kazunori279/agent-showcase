@@ -6,7 +6,7 @@
 **Type:** Live Demo  
 **Level:** 200 Technical (Apply/Use)  
 
-**Live demo:** `https://scale-control-room-<PROJECT_NUMBER>.<REGION>.run.app`  
+**Live demo:** https://scale-control-room-nhhfh7g7iq-uc.a.run.app/ui/  
 
 ## Overview
 
@@ -83,7 +83,7 @@ graph TD
 
 ## Critical User Journeys
 
-Try each prompt at the live demo:
+Try each prompt at the [live demo](https://scale-control-room-nhhfh7g7iq-uc.a.run.app/ui/):
 
 | CUJ | Prompt | Expected Outcome |
 | --- | ------ | ---------------- |
@@ -442,7 +442,7 @@ curl https://scale-planner-a2a-<PROJECT_NUMBER>.<REGION>.run.app/.well-known/age
 
 ### Live Demo Endpoints
 
-* **Control Room UI:** `https://scale-control-room-<PROJECT_NUMBER>.<REGION>.run.app`
+* **Control Room UI:** `https://scale-control-room-nhhfh7g7iq-uc.a.run.app/ui/`
 * **Planner A2A bridge:** `https://scale-planner-a2a-<PROJECT_NUMBER>.<REGION>.run.app`
 * **Control Room A2A bridge:** `https://scale-control-room-a2a-<PROJECT_NUMBER>.<REGION>.run.app`
 
