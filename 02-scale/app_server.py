@@ -30,7 +30,7 @@ EXPLAINER_REGION = os.environ.get(
 )
 EXPLAINER_KNOWLEDGE_FILE = os.path.join(UI_DIR, "demo_knowledge.md")
 EXPLAINER_LIVE_MODEL = os.environ.get(
-    "EXPLAINER_LIVE_MODEL", "gemini-3.1-flash-live-preview"
+    "EXPLAINER_LIVE_MODEL", "gemini-4-live"
 )
 EXPLAINER_LIVE_VOICE = os.environ.get("EXPLAINER_LIVE_VOICE", "Kore")
 EXPLAINER_LIVE_API_KEY = os.environ.get("GEMINI_API_KEY") or os.environ.get(

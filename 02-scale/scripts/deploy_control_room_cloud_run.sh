@@ -53,7 +53,7 @@ echo "Control Room Agent ID from metadata: ${CONTROL_ROOM_AGENT_ENGINE_ID}"
 
 # GEMINI_API_KEY is sourced from .env above. The Explainer Live API needs
 # it; without it, the SDK falls back to Vertex where
-# gemini-3.1-flash-live-preview is not served. `--env-vars-file` below
+# gemini-4-live is not served. `--env-vars-file` below
 # REPLACES env vars on each deploy, so we must forward it explicitly every time.
 if [[ -z "${GEMINI_API_KEY:-}" ]]; then
   echo "WARNING: GEMINI_API_KEY not set in 02-scale/.env. Explainer Live API will fail."
